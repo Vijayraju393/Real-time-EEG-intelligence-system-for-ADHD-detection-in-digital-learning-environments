@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Engagement Prediction</title>
+</head>
+<body>
+
+<h2>Student Engagement Prediction</h2>
+
+<form action="/predict" method="post">
+
+<!-- Basic Info -->
+Age:
+<input type="number" name="age" required><br><br>
+
+Gender:
+<select name="gender" required>
+    <option value="0">Male</option>
+    <option value="1">Female</option>
+</select><br><br>
+
+Study Duration (min):
+<input type="number" name="study_duration" required><br><br>
+
+<!-- Task Info -->
+Task Type:
+<select name="task_type" required>
+    <option value="0">Test</option>
+    <option value="1">Practice</option>
+    <option value="2">Assignment</option>
+</select><br><br>
+
+Task Difficulty:
+<select name="task_difficulty" required>
+    <option value="0">Easy</option>
+    <option value="1">Medium</option>
+    <option value="2">Hard</option>
+</select><br><br>
+
+<!-- Cognitive Features -->
+Attention Level (1-10):
+<input type="number" name="attention_level" min="1" max="10" required><br><br>
+
+Engagement Level (1-10):
+<input type="number" name="engagement_level" min="1" max="10" required><br><br>
+
+Inattention Duration (min):
+<input type="number" name="inattention_duration" required><br><br>
+
+Eye Blink Rate:
+<input type="number" name="eye_blink_rate" required><br><br>
+
+Heart Rate (bpm):
+<input type="number" name="heart_rate" required><br><br>
+
+EEG Alpha Power:
+<input type="number" step="any" name="eeg_alpha" required><br><br>
+
+EEG Beta Power:
+<input type="number" step="any" name="eeg_beta" required><br><br>
+
+EEG Theta Power:
+<input type="number" step="any" name="eeg_theta" required><br><br>
+
+EEG Delta Power:
+<input type="number" step="any" name="eeg_delta" required><br><br>
+
+Reaction Time (sec):
+<input type="number" step="any" name="reaction_time" required><br><br>
+
+Correct Responses:
+<input type="number" name="correct_responses" required><br><br>
+
+Incorrect Responses:
+<input type="number" name="incorrect_responses" required><br><br>
+
+Task Completion Time (min):
+<input type="number" name="task_completion_time" required><br><br>
+
+Break Frequency (per hour):
+<input type="number" name="break_frequency" required><br><br>
+
+Break Duration (min):
+<input type="number" name="break_duration" required><br><br>
+
+Motivation Level (1-10):
+<input type="number" name="motivation_level" min="1" max="10" required><br><br>
+
+Stress Level (1-10):
+<input type="number" name="stress_level" min="1" max="10" required><br><br>
+
+Environmental Factors:
+<select name="environmental_factors" required>
+    <option value="0">Quiet</option>
+    <option value="1">Noisy</option>
+</select><br><br>
+
+Learning Style:
+<select name="learning_style" required>
+    <option value="0">Visual</option>
+    <option value="1">Auditory</option>
+    <option value="2">Kinesthetic</option>
+</select><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+</body>
+</html>
